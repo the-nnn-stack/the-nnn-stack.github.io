@@ -32,4 +32,5 @@
   { "github": "kagurazakei", "dotfiles": "https://github.com/kagurazakei/Apostle" },
   { "github": "zax71", "dotfiles": "https://github.com/zax71/nixos" },
   { "github": "swinchen", "dotfiles": "https://github.com/swinchen/nixos-config" }
+  { "github": "khoryz666", "dotfiles": "https://github.com/khoryz666/nixos-config"}
 ]
